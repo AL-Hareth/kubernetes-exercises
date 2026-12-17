@@ -1,10 +1,10 @@
 import { serve } from '@hono/node-server'
 import { Hono } from 'hono'
 
-const app = new Hono()
+const app = new Hono();
 
 app.get('/', (c) => {
-    return c.text('Hello Hono!')
+    return c.html('<h1>Welcome to this page</h1>');
 })
 
 serve({
