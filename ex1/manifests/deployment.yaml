@@ -1,18 +1,18 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: hashgenerator-dep
+  name: logoutput
 spec:
   replicas: 1
   selector:
     matchLabels:
-      app: hashgenerator
+      app: logoutput
   template:
     metadata:
       labels:
-        app: hashgenerator
+        app: logoutput
     spec:
       containers:
-        - name: hashapp
-          image: hashapp
+        - name: logoutput
+          image: logoutput
 
